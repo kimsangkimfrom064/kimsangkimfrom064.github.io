@@ -1399,9 +1399,6 @@ comments: true
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Interlaken/interlaken-27.jpg?raw=true" alt="Interlaken 27" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Interlaken/interlaken-28.jpg?raw=true" alt="Interlaken 28" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
-  </div>
-  <div class="break-inside-avoid mb-4">
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Interlaken/interlaken-29.jpg?raw=true" alt="Interlaken 29" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
   <div class="break-inside-avoid mb-4">
