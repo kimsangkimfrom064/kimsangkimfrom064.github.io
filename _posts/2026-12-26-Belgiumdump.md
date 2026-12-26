@@ -260,9 +260,6 @@ comments: true
     <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-84.jpg" alt="Brussels 84" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-85.jpg" alt="Brussels 85" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
-  </div>
-  <div class="break-inside-avoid mb-4">
     <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-86.jpg" alt="Brussels 86" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
   <div class="break-inside-avoid mb-4">
@@ -570,9 +567,6 @@ comments: true
   </div>
   <div class="break-inside-avoid mb-4">
     <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-188.jpg" alt="Brussels 188" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
-  </div>
-  <div class="break-inside-avoid mb-4">
-    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-189.jpg" alt="Brussels 189" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
   <div class="break-inside-avoid mb-4">
     <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-190.jpg" alt="Brussels 190" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
