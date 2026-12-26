@@ -1401,4 +1401,7 @@ comments: true
   <div class="break-inside-avoid mb-4">
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Manchester/manchester-80.jpg?raw=true" alt="Manchester 80" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Manchester/manchester-81.jpg?raw=true" alt="Manchester 81" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
 </div>
