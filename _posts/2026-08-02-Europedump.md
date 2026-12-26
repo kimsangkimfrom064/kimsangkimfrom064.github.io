@@ -573,4 +573,28 @@ comments: true
   <div class="break-inside-avoid mb-4">
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-60.jpg?raw=true" alt="Budapest 60" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-61.jpg?raw=true" alt="Budapest 61" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-62.jpg?raw=true" alt="Budapest 62" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-63.jpg?raw=true" alt="Budapest 63" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-64.jpg?raw=true" alt="Budapest 64" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-65.jpg?raw=true" alt="Budapest 65" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-66.jpg?raw=true" alt="Budapest 66" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-67.jpg?raw=true" alt="Budapest 67" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-68.jpg?raw=true" alt="Budapest 68" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
 </div>
