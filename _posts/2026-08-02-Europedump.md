@@ -94,299 +94,299 @@ comments: true
 </div>
 
 <h2 class="text-2xl font-bold mt-10 mb-4">Rome</h2>
-<div class="grid grid-cols-3 md:grid-cols-4 gap-4">
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-01.jpg?raw=true" alt="Rome 1" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+<div class="columns-2 sm:columns-3 md:columns-4 gap-4">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-01.jpg?raw=true" alt="Rome 1" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-02.jpg?raw=true" alt="Rome 2" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-02.jpg?raw=true" alt="Rome 2" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-03.jpg?raw=true" alt="Rome 3" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-03.jpg?raw=true" alt="Rome 3" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-04.jpg?raw=true" alt="Rome 4" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-04.jpg?raw=true" alt="Rome 4" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-05.jpg?raw=true" alt="Rome 5" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-05.jpg?raw=true" alt="Rome 5" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-06.jpg?raw=true" alt="Rome 6" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-06.jpg?raw=true" alt="Rome 6" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-07.jpg?raw=true" alt="Rome 7" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-07.jpg?raw=true" alt="Rome 7" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-08.jpg?raw=true" alt="Rome 8" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-08.jpg?raw=true" alt="Rome 8" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-09.jpg?raw=true" alt="Rome 9" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-09.jpg?raw=true" alt="Rome 9" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-10.jpg?raw=true" alt="Rome 10" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-10.jpg?raw=true" alt="Rome 10" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-11.jpg?raw=true" alt="Rome 11" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-11.jpg?raw=true" alt="Rome 11" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-12.jpg?raw=true" alt="Rome 12" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-12.jpg?raw=true" alt="Rome 12" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-13.jpg?raw=true" alt="Rome 13" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-13.jpg?raw=true" alt="Rome 13" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-14.jpg?raw=true" alt="Rome 14" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-14.jpg?raw=true" alt="Rome 14" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-15.jpg?raw=true" alt="Rome 15" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-15.jpg?raw=true" alt="Rome 15" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-16.jpg?raw=true" alt="Rome 16" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-16.jpg?raw=true" alt="Rome 16" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-17.jpg?raw=true" alt="Rome 17" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-17.jpg?raw=true" alt="Rome 17" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-18.jpg?raw=true" alt="Rome 18" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-18.jpg?raw=true" alt="Rome 18" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-19.jpg?raw=true" alt="Rome 19" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-19.jpg?raw=true" alt="Rome 19" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-20.jpg?raw=true" alt="Rome 20" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-20.jpg?raw=true" alt="Rome 20" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-21.jpg?raw=true" alt="Rome 21" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-21.jpg?raw=true" alt="Rome 21" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-22.jpg?raw=true" alt="Rome 22" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-22.jpg?raw=true" alt="Rome 22" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-23.jpg?raw=true" alt="Rome 23" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-23.jpg?raw=true" alt="Rome 23" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-24.jpg?raw=true" alt="Rome 24" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-24.jpg?raw=true" alt="Rome 24" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-25.jpg?raw=true" alt="Rome 25" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-25.jpg?raw=true" alt="Rome 25" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-26.jpg?raw=true" alt="Rome 26" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-26.jpg?raw=true" alt="Rome 26" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-27.jpg?raw=true" alt="Rome 27" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-27.jpg?raw=true" alt="Rome 27" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-28.jpg?raw=true" alt="Rome 28" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-28.jpg?raw=true" alt="Rome 28" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-29.jpg?raw=true" alt="Rome 29" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-29.jpg?raw=true" alt="Rome 29" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-30.jpg?raw=true" alt="Rome 30" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-30.jpg?raw=true" alt="Rome 30" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-31.jpg?raw=true" alt="Rome 31" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-31.jpg?raw=true" alt="Rome 31" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-32.jpg?raw=true" alt="Rome 32" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-32.jpg?raw=true" alt="Rome 32" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-33.jpg?raw=true" alt="Rome 33" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-33.jpg?raw=true" alt="Rome 33" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-34.jpg?raw=true" alt="Rome 34" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-34.jpg?raw=true" alt="Rome 34" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-35.jpg?raw=true" alt="Rome 35" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-35.jpg?raw=true" alt="Rome 35" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-36.jpg?raw=true" alt="Rome 36" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-36.jpg?raw=true" alt="Rome 36" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-37.jpg?raw=true" alt="Rome 37" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-37.jpg?raw=true" alt="Rome 37" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-38.jpg?raw=true" alt="Rome 38" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-38.jpg?raw=true" alt="Rome 38" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-39.jpg?raw=true" alt="Rome 39" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-39.jpg?raw=true" alt="Rome 39" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-40.jpg?raw=true" alt="Rome 40" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-40.jpg?raw=true" alt="Rome 40" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-41.jpg?raw=true" alt="Rome 41" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-41.jpg?raw=true" alt="Rome 41" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-42.jpg?raw=true" alt="Rome 42" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-42.jpg?raw=true" alt="Rome 42" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-43.jpg?raw=true" alt="Rome 43" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-43.jpg?raw=true" alt="Rome 43" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-44.jpg?raw=true" alt="Rome 44" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-44.jpg?raw=true" alt="Rome 44" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-45.jpg?raw=true" alt="Rome 45" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-45.jpg?raw=true" alt="Rome 45" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-46.jpg?raw=true" alt="Rome 46" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-46.jpg?raw=true" alt="Rome 46" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-47.jpg?raw=true" alt="Rome 47" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-47.jpg?raw=true" alt="Rome 47" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-48.jpg?raw=true" alt="Rome 48" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-48.jpg?raw=true" alt="Rome 48" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-49.jpg?raw=true" alt="Rome 49" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-49.jpg?raw=true" alt="Rome 49" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-50.jpg?raw=true" alt="Rome 50" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-50.jpg?raw=true" alt="Rome 50" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-51.jpg?raw=true" alt="Rome 51" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-51.jpg?raw=true" alt="Rome 51" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-52.jpg?raw=true" alt="Rome 52" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-52.jpg?raw=true" alt="Rome 52" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-53.jpg?raw=true" alt="Rome 53" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-53.jpg?raw=true" alt="Rome 53" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-54.jpg?raw=true" alt="Rome 54" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-54.jpg?raw=true" alt="Rome 54" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-55.jpg?raw=true" alt="Rome 55" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-55.jpg?raw=true" alt="Rome 55" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-56.jpg?raw=true" alt="Rome 56" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-56.jpg?raw=true" alt="Rome 56" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-57.jpg?raw=true" alt="Rome 57" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-57.jpg?raw=true" alt="Rome 57" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-58.jpg?raw=true" alt="Rome 58" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-58.jpg?raw=true" alt="Rome 58" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-59.jpg?raw=true" alt="Rome 59" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-59.jpg?raw=true" alt="Rome 59" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-60.jpg?raw=true" alt="Rome 60" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-60.jpg?raw=true" alt="Rome 60" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-61.jpg?raw=true" alt="Rome 61" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-61.jpg?raw=true" alt="Rome 61" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-62.jpg?raw=true" alt="Rome 62" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-62.jpg?raw=true" alt="Rome 62" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-63.jpg?raw=true" alt="Rome 63" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-63.jpg?raw=true" alt="Rome 63" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-64.jpg?raw=true" alt="Rome 64" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-64.jpg?raw=true" alt="Rome 64" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-65.jpg?raw=true" alt="Rome 65" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-65.jpg?raw=true" alt="Rome 65" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-66.jpg?raw=true" alt="Rome 66" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-66.jpg?raw=true" alt="Rome 66" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-67.jpg?raw=true" alt="Rome 67" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-67.jpg?raw=true" alt="Rome 67" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-68.jpg?raw=true" alt="Rome 68" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-68.jpg?raw=true" alt="Rome 68" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-69.jpg?raw=true" alt="Rome 69" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-69.jpg?raw=true" alt="Rome 69" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-70.jpg?raw=true" alt="Rome 70" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-70.jpg?raw=true" alt="Rome 70" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-71.jpg?raw=true" alt="Rome 71" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-71.jpg?raw=true" alt="Rome 71" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-72.jpg?raw=true" alt="Rome 72" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-72.jpg?raw=true" alt="Rome 72" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-73.jpg?raw=true" alt="Rome 73" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-73.jpg?raw=true" alt="Rome 73" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-74.jpg?raw=true" alt="Rome 74" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-74.jpg?raw=true" alt="Rome 74" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-75.jpg?raw=true" alt="Rome 75" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-75.jpg?raw=true" alt="Rome 75" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-76.jpg?raw=true" alt="Rome 76" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-76.jpg?raw=true" alt="Rome 76" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-77.jpg?raw=true" alt="Rome 77" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-77.jpg?raw=true" alt="Rome 77" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-78.jpg?raw=true" alt="Rome 78" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-78.jpg?raw=true" alt="Rome 78" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-79.jpg?raw=true" alt="Rome 79" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-79.jpg?raw=true" alt="Rome 79" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-80.jpg?raw=true" alt="Rome 80" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-80.jpg?raw=true" alt="Rome 80" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-81.jpg?raw=true" alt="Rome 81" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-81.jpg?raw=true" alt="Rome 81" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-82.jpg?raw=true" alt="Rome 82" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-82.jpg?raw=true" alt="Rome 82" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-83.jpg?raw=true" alt="Rome 83" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-83.jpg?raw=true" alt="Rome 83" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-84.jpg?raw=true" alt="Rome 84" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-84.jpg?raw=true" alt="Rome 84" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-85.jpg?raw=true" alt="Rome 85" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-85.jpg?raw=true" alt="Rome 85" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-86.jpg?raw=true" alt="Rome 86" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-86.jpg?raw=true" alt="Rome 86" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-87.jpg?raw=true" alt="Rome 87" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-87.jpg?raw=true" alt="Rome 87" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-88.jpg?raw=true" alt="Rome 88" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-88.jpg?raw=true" alt="Rome 88" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-89.jpg?raw=true" alt="Rome 89" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-89.jpg?raw=true" alt="Rome 89" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-90.jpg?raw=true" alt="Rome 90" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-90.jpg?raw=true" alt="Rome 90" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-91.jpg?raw=true" alt="Rome 91" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-91.jpg?raw=true" alt="Rome 91" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-92.jpg?raw=true" alt="Rome 92" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-92.jpg?raw=true" alt="Rome 92" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-93.jpg?raw=true" alt="Rome 93" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-93.jpg?raw=true" alt="Rome 93" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-94.jpg?raw=true" alt="Rome 94" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-94.jpg?raw=true" alt="Rome 94" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-95.jpg?raw=true" alt="Rome 95" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-95.jpg?raw=true" alt="Rome 95" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-96.jpg?raw=true" alt="Rome 96" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-96.jpg?raw=true" alt="Rome 96" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-97.jpg?raw=true" alt="Rome 97" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-97.jpg?raw=true" alt="Rome 97" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
-  <div>
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-98.jpg?raw=true" alt="Rome 98" loading="lazy" class="rounded-lg shadow-md object-cover h-full w-full">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-98.jpg?raw=true" alt="Rome 98" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
 </div>
