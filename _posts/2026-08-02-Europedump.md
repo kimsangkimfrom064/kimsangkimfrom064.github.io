@@ -390,3 +390,67 @@ comments: true
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-98.jpg?raw=true" alt="Rome 98" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
 </div>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">Budapest</h2>
+<div class="columns-2 sm:columns-3 md:columns-4 gap-4">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-01.jpg?raw=true" alt="Budapest 1" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-02.jpg?raw=true" alt="Budapest 2" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-03.jpg?raw=true" alt="Budapest 3" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-04.jpg?raw=true" alt="Budapest 4" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-05.jpg?raw=true" alt="Budapest 5" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-06.jpg?raw=true" alt="Budapest 6" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-07.jpg?raw=true" alt="Budapest 7" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-08.jpg?raw=true" alt="Budapest 8" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-09.jpg?raw=true" alt="Budapest 9" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-10.jpg?raw=true" alt="Budapest 10" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-11.jpg?raw=true" alt="Budapest 11" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-12.jpg?raw=true" alt="Budapest 12" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-13.jpg?raw=true" alt="Budapest 13" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-14.jpg?raw=true" alt="Budapest 14" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-15.jpg?raw=true" alt="Budapest 15" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-16.jpg?raw=true" alt="Budapest 16" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-17.jpg?raw=true" alt="Budapest 17" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-18.jpg?raw=true" alt="Budapest 18" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-19.jpg?raw=true" alt="Budapest 19" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-20.jpg?raw=true" alt="Budapest 20" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+</div>
