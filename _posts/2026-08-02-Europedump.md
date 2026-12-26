@@ -899,3 +899,67 @@ comments: true
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-99.jpg?raw=true" alt="Prague 99" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
 </div>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">Paris</h2>
+<div class="columns-2 sm:columns-3 md:columns-4 gap-4">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-01.jpg?raw=true" alt="Paris 1" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-02.jpg?raw=true" alt="Paris 2" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-03.jpg?raw=true" alt="Paris 3" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-04.jpg?raw=true" alt="Paris 4" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-05.jpg?raw=true" alt="Paris 5" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-06.jpg?raw=true" alt="Paris 6" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-07.jpg?raw=true" alt="Paris 7" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-08.jpg?raw=true" alt="Paris 8" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-09.jpg?raw=true" alt="Paris 9" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-10.jpg?raw=true" alt="Paris 10" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-11.jpg?raw=true" alt="Paris 11" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-12.jpg?raw=true" alt="Paris 12" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-13.jpg?raw=true" alt="Paris 13" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-14.jpg?raw=true" alt="Paris 14" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-15.jpg?raw=true" alt="Paris 15" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-16.jpg?raw=true" alt="Paris 16" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-17.jpg?raw=true" alt="Paris 17" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-18.jpg?raw=true" alt="Paris 18" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-19.jpg?raw=true" alt="Paris 19" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Paris/paris-20.jpg?raw=true" alt="Paris 20" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+</div>
