@@ -8,9 +8,6 @@ comments: true
 <h2 class="text-2xl font-bold mt-10 mb-4">Rome</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
-    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-01.jpg?raw=true" alt="Rome 1" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
-  </div>
-  <div class="break-inside-avoid mb-4">
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Rome/rome-02.jpg?raw=true" alt="Rome 2" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
   <div class="break-inside-avoid mb-4">
