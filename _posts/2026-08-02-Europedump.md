@@ -598,3 +598,64 @@ comments: true
     <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Budapest/budapest-68.jpg?raw=true" alt="Budapest 68" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
 </div>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">Prague</h2>
+<div class="columns-2 sm:columns-3 md:columns-4 gap-4">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-01.jpg?raw=true" alt="Prague 1" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-02.jpg?raw=true" alt="Prague 2" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-03.jpg?raw=true" alt="Prague 3" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-04.jpg?raw=true" alt="Prague 4" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-05.jpg?raw=true" alt="Prague 5" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-06.jpg?raw=true" alt="Prague 6" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-07.jpg?raw=true" alt="Prague 7" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-08.jpg?raw=true" alt="Prague 8" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-09.jpg?raw=true" alt="Prague 9" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-10.jpg?raw=true" alt="Prague 10" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-11.jpg?raw=true" alt="Prague 11" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-12.jpg?raw=true" alt="Prague 12" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-13.jpg?raw=true" alt="Prague 13" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-14.jpg?raw=true" alt="Prague 14" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-15.jpg?raw=true" alt="Prague 15" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-16.jpg?raw=true" alt="Prague 16" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-17.jpg?raw=true" alt="Prague 17" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-18.jpg?raw=true" alt="Prague 18" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://github.com/kimsangkimfrom064/data-center/blob/main/images/Prague/prague-19.jpg?raw=true" alt="Prague 19" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
+  </div>
+</div>
