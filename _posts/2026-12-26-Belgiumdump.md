@@ -719,3 +719,67 @@ comments: true
     <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-237.jpg" alt="Brussels 237" loading="lazy" class="rounded-lg shadow-md w-full h-auto block">
   </div>
 </div>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">Genk</h2>
+<div class="columns-2 sm:columns-3 md:columns-4 gap-4">
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-01.jpg" alt="Genk 1" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-02.jpg" alt="Genk 2" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-03.jpg" alt="Genk 3" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-04.jpg" alt="Genk 4" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-05.jpg" alt="Genk 5" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-06.jpg" alt="Genk 6" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-07.jpg" alt="Genk 7" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-08.jpg" alt="Genk 8" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-09.jpg" alt="Genk 9" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-10.jpg" alt="Genk 10" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-11.jpg" alt="Genk 11" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-12.jpg" alt="Genk 12" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-13.jpg" alt="Genk 13" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-14.jpg" alt="Genk 14" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-15.jpg" alt="Genk 15" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-16.jpg" alt="Genk 16" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-17.jpg" alt="Genk 17" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-18.jpg" alt="Genk 18" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-19.jpg" alt="Genk 19" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-20.jpg" alt="Genk 20" loading="lazy" class="rounded-lg shadow-md w-full h-auto block" />
+  </div>
+</div>
