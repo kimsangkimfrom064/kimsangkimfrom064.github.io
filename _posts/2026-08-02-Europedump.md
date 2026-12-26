@@ -1,9 +1,11 @@
 ---
 layout: single
-title:  "Europedump(Updating...)"
+title: "Europedump"
 comments: true
 ---
 <script src="https://cdn.tailwindcss.com"></script>
+
+<p class="text-sm text-gray-500 mb-6">There are quite a few photos here — please wait patiently as they load.</p>
 
 <h2 class="text-2xl font-bold mt-10 mb-4">Rome</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
