@@ -4,6 +4,8 @@ main:
     url: /about/
   - title: "Photos"
     url: /photos/
+  - title: "Music"
+    url: /music/
   # - title: "Quick-Start Guide"
   #   url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
   # - title: "Sample Posts"
