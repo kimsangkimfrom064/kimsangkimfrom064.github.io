@@ -1107,6 +1107,30 @@ comments: true
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-94.jpg" width="1024" height="768" alt="Prague 94" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 2048 1536"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-100.jpg" width="2048" height="1536" alt="Prague 100" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 2048 1536"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-101.jpg" width="2048" height="1536" alt="Prague 101" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 1024 768"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-102.jpg" width="1024" height="768" alt="Prague 102" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-103.jpg" width="640" height="480" alt="Prague 103" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-104.jpg" width="640" height="480" alt="Prague 104" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 1024 768"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-105.jpg" width="1024" height="768" alt="Prague 105" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-106.jpg" width="640" height="480" alt="Prague 106" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-107.jpg" width="640" height="480" alt="Prague 107" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+  </div>
+  <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 1024'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-95.jpg" width="768" height="1024" alt="Prague 95" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
