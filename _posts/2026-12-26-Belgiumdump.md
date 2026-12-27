@@ -1,6 +1,8 @@
 ---
 layout: single
 title: "Belgiumdump"
+permalink: /Belgiumdump/
+categories: [Photos]
 comments: true
 ---
 <script src="https://cdn.tailwindcss.com"></script>

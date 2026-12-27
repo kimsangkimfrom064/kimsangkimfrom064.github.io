@@ -1,6 +1,8 @@
 ---
 layout: single
 title: "Europedump"
+permalink: /Europedump/
+categories: [Photos]
 comments: true
 ---
 <script src="https://cdn.tailwindcss.com"></script>
