@@ -4,12 +4,15 @@ title: "Europedump"
 permalink: /Europedump/
 categories: [Photos]
 comments: true
+toc: true
+toc_sticky: true
+toc_label: "CITIES"
 ---
 <script src="https://cdn.tailwindcss.com"></script>
 
 <p class="text-sm text-gray-500 mb-6">There are quite a few photos here — please wait patiently as they load.</p>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">London</h2>
+<h2 id="london" class="text-2xl font-bold mt-10 mb-4">London</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/London/london-01.jpg" width="1024" height="768" alt="London 1" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -319,7 +322,7 @@ comments: true
   </div>
 </div>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Rome</h2>
+<h2 id="rome" class="text-2xl font-bold mt-10 mb-4">Rome</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Rome/rome-02.jpg" width="1024" height="768" alt="Rome 2" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -614,7 +617,7 @@ comments: true
   </div>
 </div>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Budapest</h2>
+<h2 id="budapest" class="text-2xl font-bold mt-10 mb-4">Budapest</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Budapest/budapest-01.jpg" width="1024" height="768" alt="Budapest 1" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -822,7 +825,7 @@ comments: true
   </div>
 </div>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Prague</h2>
+<h2 id="prague" class="text-2xl font-bold mt-10 mb-4">Prague</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-01.jpg" width="1024" height="768" alt="Prague 1" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -1107,28 +1110,28 @@ comments: true
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-94.jpg" width="1024" height="768" alt="Prague 94" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 2048 1536"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-100.jpg" width="2048" height="1536" alt="Prague 100" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2048 1536'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-100.jpg" width="2048" height="1536" alt="Prague 100" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 2048 1536"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-101.jpg" width="2048" height="1536" alt="Prague 101" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2048 1536'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-101.jpg" width="2048" height="1536" alt="Prague 101" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 1024 768"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-102.jpg" width="1024" height="768" alt="Prague 102" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-102.jpg" width="1024" height="768" alt="Prague 102" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-103.jpg" width="640" height="480" alt="Prague 103" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-103.jpg" width="640" height="480" alt="Prague 103" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-104.jpg" width="640" height="480" alt="Prague 104" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-104.jpg" width="640" height="480" alt="Prague 104" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 1024 768"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-105.jpg" width="1024" height="768" alt="Prague 105" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-105.jpg" width="1024" height="768" alt="Prague 105" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-106.jpg" width="640" height="480" alt="Prague 106" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-106.jpg" width="640" height="480" alt="Prague 106" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 640 480"%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-107.jpg" width="640" height="480" alt="Prague 107" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-107.jpg" width="640" height="480" alt="Prague 107" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 1024'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Prague/prague-95.jpg" width="768" height="1024" alt="Prague 95" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -1147,7 +1150,7 @@ comments: true
   </div>
 </div>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Paris</h2>
+<h2 id="paris" class="text-2xl font-bold mt-10 mb-4">Paris</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 1024'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Paris/paris-01.jpg" width="768" height="1024" alt="Paris 1" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -1406,7 +1409,7 @@ comments: true
   </div>
 </div>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Manchester</h2>
+<h2 id="manchester" class="text-2xl font-bold mt-10 mb-4">Manchester</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Manchester/manchester-01.jpg" width="1024" height="768" alt="Manchester 1" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -1653,7 +1656,7 @@ comments: true
   </div>
 </div>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Interlaken</h2>
+<h2 id="interlaken" class="text-2xl font-bold mt-10 mb-4">Interlaken</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 886 886'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Interlaken/interlaken-01.jpg" width="886" height="886" alt="Interlaken 1" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">

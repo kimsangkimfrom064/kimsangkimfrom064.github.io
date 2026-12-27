@@ -4,10 +4,15 @@ title: "Belgiumdump"
 permalink: /Belgiumdump/
 categories: [Photos]
 comments: true
+toc: true
+toc_sticky: true
+toc_label: "CITIES"
 ---
 <script src="https://cdn.tailwindcss.com"></script>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Brussels</h2>
+<p class="text-sm text-gray-500 mb-6">There are quite a few photos here — please wait patiently as they load.</p>
+
+<h2 id="brussels" class="text-2xl font-bold mt-10 mb-4">Brussels</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1536 2048'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-329.jpg" width="1536" height="2048" alt="Brussels 329" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
@@ -1013,7 +1018,7 @@ comments: true
   </div>
 </div>
 
-<h2 class="text-2xl font-bold mt-10 mb-4">Genk</h2>
+<h2 id="genk" class="text-2xl font-bold mt-10 mb-4">Genk</h2>
 <div class="columns-2 sm:columns-3 md:columns-4 gap-4">
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Genk/genk-01.jpg" width="1024" height="768" alt="Genk 1" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
