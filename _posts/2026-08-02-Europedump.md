@@ -1351,7 +1351,7 @@ toc_label: "CITIES"
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 1024'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Paris/paris-66.jpg" width="768" height="1024" alt="Paris 66" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 1024'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Paris/paris-67.jpg" width="768" height="1024" alt="Paris 67" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1536 2048'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Paris/paris-67.jpg" width="1536" height="2048" alt="Paris 67" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1182 665'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Paris/paris-68.jpg" width="1182" height="665" alt="Paris 68" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
