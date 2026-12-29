@@ -678,9 +678,6 @@ toc_label: "CITIES"
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-215.jpg" width="1024" height="768" alt="Brussels 215" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-216.jpg" width="1024" height="768" alt="Brussels 216" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
-  </div>
-  <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-217.jpg" width="1024" height="768" alt="Brussels 217" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
