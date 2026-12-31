@@ -792,7 +792,7 @@ toc_label: "CITIES"
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-255.jpg" width="1024" height="768" alt="Brussels 255" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 768'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-256.jpg" width="1024" height="768" alt="Brussels 256" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2048 1536'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-256.jpg" width="2048" height="1536" alt="Brussels 256" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
   </div>
   <div class="break-inside-avoid mb-4">
     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 1024'%3E%3C/svg%3E" data-src="https://raw.githubusercontent.com/kimsangkimfrom064/data-center/main/images/Brussels/brussels-257.jpg" width="768" height="1024" alt="Brussels 257" decoding="async" class="rounded-lg shadow-md w-full h-auto block bg-gray-200">
